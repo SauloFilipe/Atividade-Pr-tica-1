@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Roboto Mono', monospace;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('https://pbs.twimg.com/media/EcVffixWAAEXJpG.jpg');
+  min-height: 100vh;
+  margin: 0;
+}
+
+.lateral {
+  position: sticky;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 60px;
+  padding: 20px 0;
+  gap: 30px;
+  border-right: 1px solid #ddd;
+  height: 110vh;
+  background-color: #F8DBE1;
+}
+
+.lateral i {
+  cursor: pointer;
+  font-size: 24px;
+}
+
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.feed {
+  width: 600px;
+  border-radius: 10px;
+  padding: 30px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.infos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.infos img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nome {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: bold;
+  color: #fff;
+
+}
+
+.arroba {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: bold;
+  font-size: 14px;
+  color: rgb(194, 188, 188);
+}
+
+.botao {
+  font-family: 'Roboto Mono', monospace;
+    cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  backdrop-filter: blur(5px);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.botao:hover {
+  transform: scale(1.05);
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+.post-box {
+  margin-bottom: 30px;
+}
+
+.post-box textarea {
+  resize: none;
+  width: 100%;
+  padding: 10px;
+  height: 60px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(6px);
+}
+
+.post-box textarea::placeholder {
+  color: black;
+}
+
+.post-box button {
+  font-family: 'Roboto Mono', monospace;
+  border: none;
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  backdrop-filter: blur(5px);
+  color: #fff;
+}
+
+.post-box button:hover {
+  transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.35);
+}
+
+.post {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.post-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.post-content {
+  margin: 10px 0;
+  color: #fff;
+}
+
+.post-footer {
+  font-size: 14px;
+    color: #dad5d5;
+}
+
+.post-footer span {
+  margin-right: 15px;
+}
